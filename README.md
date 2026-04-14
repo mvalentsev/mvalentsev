@@ -1,3 +1,6 @@
 <p align="center">
-  <img src="./image.png" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./image-dark.png">
+    <img src="./image.png" />
+  </picture>
 </p>
